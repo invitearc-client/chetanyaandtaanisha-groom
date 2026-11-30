@@ -59,7 +59,7 @@ export default function HeroSection() {
         </div>
 
         {/* ================= BUTTONS ================= */}
-        <div className="mt-20   items-center justify-center  md:gap-4 flex-row ">
+        <div className="mt-20   items-center justify-center  md:gap-4 flex-row mb-10">
           <LadkeDetails />
         </div>
       </div>
