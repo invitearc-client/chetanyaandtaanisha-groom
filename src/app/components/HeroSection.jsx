@@ -8,14 +8,12 @@ import BottomNavigation from "../components/BottomNavigation";
 import MarriageCountdown from "../components/MarriageCountdown";
 import ScratchText from "../components/ScratchText";
 
-export default function HeroSection({ onSideChange }) {
+export default function HeroSection() {
   const [revealed, setRevealed] = useState(false);
   const [selectedSide, setSelectedSide] = useState(null);
 
-  const selectSide = (side, event) => {
-    event.stopPropagation();
+  const selectSide = (side) => {
     setSelectedSide(side);
-    onSideChange?.(side);
   };
 
   return (
@@ -73,8 +71,7 @@ export default function HeroSection({ onSideChange }) {
           {/* LADKE */}
           <button
             type="button"
-            data-side-song
-            onClick={(event) => selectSide("ladke", event)}
+            onClick={() => selectSide("ladke")}
             className={`relative flex items-center justify-between
   w-full max-w-[195px] md:max-w-[220px] lg:max-w-[250px] px-6 lg:px-11 py-3
   text-xs tracking-[0.12em] text-[#2B1A12] font-semibold
@@ -94,7 +91,7 @@ export default function HeroSection({ onSideChange }) {
             />
 
             <span className="flex-1 text-center font-cormorant-garamond font-semibold tracking-wide pl-1 uppercase">
-              Groom Side
+             Click Here
             </span>
 
             {/* Right Arrow */}
@@ -109,42 +106,6 @@ export default function HeroSection({ onSideChange }) {
             </svg>
           </button>
 
-          {/* LADKI */}
-          <button
-            type="button"
-            data-side-song
-            onClick={(event) => selectSide("ladki", event)}
-            className={`relative flex items-center justify-between
-  w-full max-w-[195px] md:max-w-[220px] lg:max-w-[250px] px-6 lg:px-10 py-3
-  text-xs tracking-[0.12em] text-[#2B1A12] font-semibold
-  transition-all duration-300
-  w-[195px] md:w-[220px] lg:w-[250px] md:py-3.5 md:text-sm
-  cursor-pointer font-cormorant-garamond
-  bg-[url('/assets/button_bg.png')]
-  bg-contain bg-center bg-no-repeat
-  hover:scale-105
-  ${selectedSide === "ladki" ? "scale-105 shadow-lg" : ""}
-`}
-          >
-            <img
-              src="/assets/ladki.png"
-              alt="Mata Image"
-              className="w-5 shrink-0"
-            />
-            <span className="flex-1 text-center font-cormorant-garamond font-semibold tracking-wide pl-1 uppercase">
-              Bride Side
-            </span>
-
-            <svg
-              className="h-4 w-4 shrink-0 text-[#9B782F]"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-            >
-              <path d="m9 5 7 7-7 7" />
-            </svg>
-          </button>
         </div>
         {/* ================= CHOOSE TEXT ================= */}
         <div className="mt-4 text-center sm:mt-16 md:mt-10 mb-24">

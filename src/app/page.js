@@ -28,7 +28,6 @@ export default function Home() {
 
   const audioRef = useRef(null);
   const startedRef = useRef(false);
-  const currentSideRef = useRef(null);
 
   const [started, setStarted] = useState(false);
   const [playing, setPlaying] = useState(false);
@@ -53,36 +52,7 @@ export default function Home() {
 
     if (!audio || startedRef.current) return;
 
-    currentSideRef.current = null;
     await playAudio(audio);
-  };
-
-  const changeSong = async (side) => {
-    const audio = audioRef.current;
-    if (!audio) return;
-
-    const nextSrc =
-      side === "ladke"
-        ? "/assets/ladka.mp3"
-        : side === "ladki"
-        ? "/assets/ladki.mp3"
-        : "/assets/song.mp3";
-
-    // Same side: don't restart the song
-    if (currentSideRef.current === side) return;
-
-    currentSideRef.current = side;
-    startedRef.current = true;
-    setStarted(true);
-
-    audio.pause();
-    audio.src = nextSrc;
-    audio.load();
-
-    audio.oncanplay = async () => {
-      audio.oncanplay = null;
-      await playAudio(audio);
-    };
   };
 
   const toggleMusic = async () => {
@@ -98,12 +68,7 @@ export default function Home() {
   };
 
   useEffect(() => {
-    const handler = (event) => {
-      if (event.target instanceof Element &&
-          event.target.closest("[data-side-song]")) {
-        return;
-      }
-
+    const handler = () => {
       startMusic();
     };
 
@@ -128,7 +93,7 @@ export default function Home() {
 
       <audio
         ref={audioRef}
-        src="/assets/song.mp3"
+        src="/assets/ladka.mp3"
         loop
         preload="auto"
         playsInline
@@ -174,7 +139,7 @@ export default function Home() {
 
 
       <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-        <HeroSection onSideChange={changeSong} />
+        <HeroSection />
       </div>
     </>
   );
