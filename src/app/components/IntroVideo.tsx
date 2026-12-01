@@ -67,6 +67,27 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
       }`}
       style={{ width: "100vw", height: "100%" }}
     >
+
+      {!started && (
+        <button
+          type="button"
+          onClick={playVideo}
+          aria-label="Play intro video"
+          className="absolute inset-0 z-20 h-full w-full cursor-pointer border-0 p-0"
+          style={{
+            backgroundImage: "url('/assets/hero-poster.png')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
+          }}
+        >
+ <span className="absolute left-1/2 top-[35%] -translate-x-1/2 -translate-y-1/2 text-center text-3xl  text-[#F8D7A0] md:text-4xl font-cormorant-garamond">
+            Tap to Open
+          </span>
+        </button>
+      )}
+
+      
       <video
         ref={videoRef}
         poster="/assets/hero-poster.png"
