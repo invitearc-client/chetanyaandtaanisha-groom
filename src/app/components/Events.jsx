@@ -8,7 +8,7 @@ export default function Events() {
     <>
       <div className="mt-12 lg:mt-20 flex flex-col justify-center items-center">
         <p className="text-[#F6F0E4] font-cormorant-garamond md:text-2xl text-[17px] mb-6 md:mb-10">
-          It would be our privilege to have you with us on this joyous occasion as follow
+          It would be our privilege to have you with us on this joyous occasion as follows
         </p>
         {/* <ScratchText onReveal={() => setRevealed(true)} />
 
