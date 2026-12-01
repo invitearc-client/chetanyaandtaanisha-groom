@@ -45,7 +45,7 @@ export default function LadkiEvents() {
             </p>
 
             <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              6:30 PM Onwards
+              6:30 PM onwards
             </p>
 
             <img
@@ -55,7 +55,7 @@ export default function LadkiEvents() {
             />
             <p className="text-[#775A19] jacques-francois-regular text-sm md:text-sm lg:text-base px-4 md:px-0 leading-5 max-w-[650px]">
               Join us for an evening of prayers, bhajan & dance, as we seek
-              divine blessings of Mata Rani to commence the Wedding Celebration
+              divine blessings of Mata Rani to commence the Wedding Celebrations
             </p>
             <div className="w-[200px] border-b border-[#E8D1AF] my-3" />
 
@@ -96,7 +96,7 @@ export default function LadkiEvents() {
             </p>
 
             <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              12:00 PM Onwards
+              12:00 PM onwards
             </p>
 
             <img
@@ -147,8 +147,8 @@ export default function LadkiEvents() {
               1st Feb 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              11:00 AM Onwards
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
+              11:00 AM onwards
             </p>
 
             <img
@@ -201,8 +201,8 @@ export default function LadkiEvents() {
               1st Feb 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              7:00 PM Onwards
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
+              7:00 PM onwards
             </p>
 
             <img
@@ -361,7 +361,7 @@ export default function LadkiEvents() {
             </p>
 
             <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              8:00 PM Onwards
+              8:00 PM onwards
             </p>
 
             <img
@@ -421,7 +421,7 @@ export default function LadkiEvents() {
             </p>
 
             <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              8:00 AM Onwards
+              8:00 AM onwards
             </p>
 
             <img

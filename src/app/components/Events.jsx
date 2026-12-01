@@ -43,8 +43,8 @@ export default function Events() {
               26th January 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              10:00 AM Onwards
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
+              10:00 AM onwards
             </p>
 
             <img
@@ -55,14 +55,14 @@ export default function Events() {
 
             <p className="text-[#775A19] jacques-francois-regular text-sm md:text-sm lg:text-base px-4 md:px-0 leading-5 max-w-[650px]">
               Join us for an afternoon of prayers, bhajan & dance, as we seek
-              divine blessings of Mata Rani to commence the Wedding Celebration
-              of Chetanya & Taanisha
+              divine blessings of Mata Rani to commence the Wedding Celebrations
+              of Chetanya & Taanisha.
             </p>
 
             <div className="w-[200px] border-b border-[#E8D1AF] my-3" />
 
             <p className="text-[#775A19] jacques-francois-regular text-sm  md:text-[13px] lg:text-[15px] mt-2">
-              CHOWKI
+              VENUE
             </p>
 
             <p className="text-[#775A19] jacques-francois-regular text-xl md:text-[18px] lg:text-xl mt-1">
@@ -100,7 +100,7 @@ export default function Events() {
           </p>
 
           <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-            12:00 PM Onwards
+            12:00 PM onwards
           </p>
 
           <img
@@ -142,8 +142,8 @@ export default function Events() {
               1st Feb 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              11:00 AM Onwards
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
+              11:00 AM onwards
             </p>
 
             <img
@@ -198,8 +198,8 @@ export default function Events() {
               1st Feb 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              7:00 PM Onwards
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
+              7:00 PM onwards
             </p>
 
             <img
@@ -284,13 +284,13 @@ export default function Events() {
               <div className="flex justify-between items-center bg-[#FFF0D9] border border-[#E8C99E] rounded-md px-3 py-1.5">
                 <div className="flex flex-col items-start text-left">
                   <h3 className="font-cormorant-garamond text-[#805719] text-[14px] md:text-[15px] leading-tight">
-                    Sehra bandi and Baraat
+                    Sehra Bandi and Baraat
                   </h3>
                   <p className="font-cormorant-garamond text-[#A17A3F] text-[12px] md:text-[13px] leading-tight">
                     Krishna Mandir
                   </p>
                 </div>
-                <p className="jacques-francois-regular text-[#805719] text-[14px]">
+                <p className="font-cormorant-garamond text-[15px] text-[#805719]">
                   10:00 AM
                 </p>
               </div>
@@ -318,7 +318,7 @@ export default function Events() {
                     Baori
                   </p>
                 </div>
-                <p className="jacques-francois-regular text-[#805719] text-[14px]">
+                <p className="font-cormorant-garamond text-[15px] text-[#805719]">
                   3:00 PM
                 </p>
               </div>
@@ -364,8 +364,8 @@ export default function Events() {
               2nd Feb 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              8:00 PM Onwards
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
+              8:00 PM onwards
             </p>
 
             <img
@@ -422,8 +422,8 @@ export default function Events() {
               3rd Feb 2027
             </p>
 
-            <p className="text-[#775A19] jacques-francois-regular text-[15px] md:text-[14px] lg:text-[15px]">
-              8:00 AM Onwards
+            <p className="text-[#775A19] font-cormorant-garamond text-[16px]">
+              8:00 AM onwards
             </p>
 
             <img
